@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+dist/
+npm-debug.*
+*.log
+.env
+server/index.js
+server/build/
+nakama-data/*.db
